@@ -1,4 +1,4 @@
-## Aruni
+## I'm a computational biologist with a backgorund in protein evolution. My research  has consistently focused on understanding how biological function is preserved despite substantial, and at times radical, changes in molecular composition. This naturally led me to develop a strong interest and curiosity in computational protein design, where the emphasis shifts from explaining how evolution arrived at functional molecules to asking what principles are sufficient to create them.
 
 <!--
 **asenarat/asenarat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
