@@ -3,7 +3,7 @@
 ## I'm an open science advocate interested in AI-driven protein design and open-source research software. Recently, I mapped the open-source ecosystem surrounding AI protein design tools and databases.
 
 ## Featured projects: 
-## [Protein Design Tools](https://asenarat.github.io/protein-design-tools/) (Interactive map of the open-source AI protein design ecosystem).
+## [Protein Design Atlas](https://asenarat.github.io/protein-design-tools/) (Interactive map of the open-source AI protein design ecosystem).
 ## [Repository](https://github.com/asenarat/asenarat.github.io)
 
 <!--
