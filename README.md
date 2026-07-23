@@ -1,6 +1,6 @@
 ## I'm a computational biologist with a background in protein evolution. My research has focused on understanding how biological function is preserved despite major changes in molecular composition. This perspective naturally led me toward computational protein design: moving from understanding how evolution creates functional molecules to exploring the principles that allow us to design them.
 
-## I'm an open science advocate interested in AI-driven protein design and open-source research software. Recently, I mapped the open-source ecosystem surrounding AI protein design tools and databases.
+## I'm also an advocate for open science and open-source research software. Recently, I mapped the open-source ecosystem surrounding AI protein design tools and databases.
 
 ## Featured projects: 
 ## [Protein Design Atlas](https://asenarat.github.io/protein-design-tools/) (Interactive map of the open-source AI protein design ecosystem).
